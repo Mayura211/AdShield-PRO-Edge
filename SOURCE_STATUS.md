@@ -1,3 +1,12 @@
+# V2.5.1 follow-up verification — December 5, 2026
+
+The source candidate ZIP is now present in the public repository (upload commit bc3f3f416e838d969b5c1b44b06cd1d451f8e989). See the README for the direct link. The developer reports that the tested websites showed no ads with the new package.
+
+An independent offline build from the extracted candidate archive completed using Node 22.16.0, bash, jq and Python 3, with the captured input fetcher in offline mode. All 941 file paths matched the original test package: 869 files were byte-identical and the other 72 generated scriptlet files matched after normalizing the random UUID and consistently mapping the six random zeta function identifiers. [REBUILD_V2.5.1.sh](REBUILD_V2.5.1.sh) documents the offline procedure. No changes were made to the tested extension package.
+
+Outstanding: review the full set of third-party license terms and notices, including the Polish filter snapshots under CC BY-NC-SA 4.0, the preferred editable forms of modified assets, and final runtime privacy disclosures. Do not claim universal ad blocking or certified GPL compliance. The Microsoft store submission remains a developer decision.
+
+---
 # V2.5.1 source rebuild — December 5, 2026
 
 The [test-only workflow run](https://github.com/Mayura211/AdShield-PRO-Edge/actions/runs/47407633624) completed successfully. The downloaded artifact was statically inspected:
