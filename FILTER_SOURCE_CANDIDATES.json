@@ -245,7 +245,12 @@
     },
     {
       "url": "https://cdn.jsdelivr.net/gh/hufilter/hufilter@gh-pages/hufilter-ublock.txt",
-      "status": "unresolved"
+      "status": "historical candidate",
+      "repo": "hufilter/hufilter",
+      "path": "hufilter-ublock.txt",
+      "commit": "5afb2f9428a098bcad951f04cde35e82fb3fd884",
+      "date": "2026-11-25T14:43:51Z",
+      "candidate": "https://raw.githubusercontent.com/hufilter/hufilter/5afb2f9428a098bcad951f04cde35e82fb3fd884/hufilter-ublock.txt"
     },
     {
       "url": "https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/subscriptions/abpindo.txt",
@@ -354,15 +359,30 @@
     },
     {
       "url": "https://raw.githubusercontent.com/tcptomato/ROad-Block/master/road-block-filters-light.txt",
-      "status": "unresolved"
+      "status": "historical candidate",
+      "repo": "tcptomato/ROad-Block",
+      "path": "road-block-filters-light.txt",
+      "commit": "5c6b53b8682ebde66211542e5a2b93fa01d8206a",
+      "date": "2026-11-23T09:21:18Z",
+      "candidate": "https://raw.githubusercontent.com/tcptomato/ROad-Block/5c6b53b8682ebde66211542e5a2b93fa01d8206a/road-block-filters-light.txt"
     },
     {
       "url": "https://raw.githubusercontent.com/easylist/ruadlist/{commit}/RuAdList-uBO.txt",
-      "status": "unresolved"
+      "status": "historical candidate",
+      "repo": "easylist/ruadlist",
+      "path": "RuAdList-uBO.txt",
+      "commit": "88672d9216bde4f252c2115daedf3d5e2a1f1ada",
+      "date": "2022-08-03T10:57:34Z",
+      "candidate": "https://raw.githubusercontent.com/easylist/ruadlist/88672d9216bde4f252c2115daedf3d5e2a1f1ada/RuAdList-uBO.txt"
     },
     {
       "url": "https://raw.githubusercontent.com/easylist/ruadlist/master/cntblock.txt",
-      "status": "unresolved"
+      "status": "historical candidate",
+      "repo": "easylist/ruadlist",
+      "path": "cntblock.txt",
+      "commit": "9b3103cc7f20b34998c60a6885c681ba6d4dbc75",
+      "date": "2026-11-22T15:25:54Z",
+      "candidate": "https://raw.githubusercontent.com/easylist/ruadlist/9b3103cc7f20b34998c60a6885c681ba6d4dbc75/cntblock.txt"
     },
     {
       "url": "https://easylist-downloads.adblockplus.org/easylistspanish.txt",
@@ -374,15 +394,30 @@
     },
     {
       "url": "https://raw.githubusercontent.com/betterwebleon/slovenian-list/master/filters.txt",
-      "status": "unresolved"
+      "status": "historical candidate",
+      "repo": "betterwebleon/slovenian-list",
+      "path": "filters.txt",
+      "commit": "89682f880d714bb7d7b2bf066c2bc4b4220459e6",
+      "date": "2024-11-28T07:11:03Z",
+      "candidate": "https://raw.githubusercontent.com/betterwebleon/slovenian-list/89682f880d714bb7d7b2bf066c2bc4b4220459e6/filters.txt"
     },
     {
       "url": "https://raw.githubusercontent.com/lassekongo83/Frellwits-filter-lists/master/Frellwits-Swedish-Filter.txt",
-      "status": "unresolved"
+      "status": "historical candidate",
+      "repo": "lassekongo83/Frellwits-filter-lists",
+      "path": "Frellwits-Swedish-Filter.txt",
+      "commit": "c655513bb4e1a36dd28f2aa00f1e9968d19477a6",
+      "date": "2026-11-26T06:14:08Z",
+      "candidate": "https://raw.githubusercontent.com/lassekongo83/Frellwits-filter-lists/c655513bb4e1a36dd28f2aa00f1e9968d19477a6/Frellwits-Swedish-Filter.txt"
     },
     {
       "url": "https://raw.githubusercontent.com/easylist-thailand/easylist-thailand/master/subscription/easylist-thailand.txt",
-      "status": "unresolved"
+      "status": "historical candidate",
+      "repo": "easylist-thailand/easylist-thailand",
+      "path": "subscription/easylist-thailand.txt",
+      "commit": "919680a57a06301225cb5d59499af6b22470b826",
+      "date": "2026-10-19T16:06:11Z",
+      "candidate": "https://raw.githubusercontent.com/easylist-thailand/easylist-thailand/919680a57a06301225cb5d59499af6b22470b826/subscription/easylist-thailand.txt"
     },
     {
       "url": "https://filters.adtidy.org/extension/ublock/filters/13.txt",
