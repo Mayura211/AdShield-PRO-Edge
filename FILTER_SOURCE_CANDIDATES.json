@@ -1,0 +1,330 @@
+{
+  "status": "Historical candidates, not verified as original build inputs; no engine changes",
+  "release": "2026.1127.1828",
+  "cutoff_utc": "2026-11-27T18:28:50Z",
+  "uAssets_published": {
+    "commit": "35504e215dbf003ba9662157d6538996164f612c",
+    "committer_date": "2026-11-27T16:50:47Z"
+  },
+  "uAssets_source": {
+    "commit": "c3250fa816058ee239f4b9cbff5e21d7812a39c6",
+    "committer_date": "2026-11-27T16:50:33Z"
+  },
+  "sources": [
+    {
+      "url": "https://ublockorigin.github.io/uAssets/filters/quick-fixes.min.txt",
+      "candidate": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/35504e215dbf003ba9662157d6538996164f612c/filters/quick-fixes.min.txt",
+      "git_blob": "06bb2fcbd3152cad2553e456dcace80141c9cad1",
+      "size": 73373,
+      "status": "historical candidate"
+    },
+    {
+      "url": "https://ublockorigin.github.io/uAssets/filters/unbreak.min.txt",
+      "candidate": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/35504e215dbf003ba9662157d6538996164f612c/filters/unbreak.min.txt",
+      "git_blob": "9ccb85621193d4d7e9380ed1ec2f85e49cee25fe",
+      "size": 178828,
+      "status": "historical candidate"
+    },
+    {
+      "url": "https://ublockorigin.github.io/uAssets/filters/filters.min.txt",
+      "candidate": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/35504e215dbf003ba9662157d6538996164f612c/filters/filters.min.txt",
+      "git_blob": "ad50efcf0ebd2b9deeb6022f8a949cd65fb6c986",
+      "size": 1943910,
+      "status": "historical candidate"
+    },
+    {
+      "url": "https://ublockorigin.github.io/uAssets/filters/privacy.min.txt",
+      "candidate": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/35504e215dbf003ba9662157d6538996164f612c/filters/privacy.min.txt",
+      "git_blob": "831d62eb479715df534b2ded6d863eab5851808a",
+      "size": 140989,
+      "status": "historical candidate"
+    },
+    {
+      "url": "https://ublockorigin.github.io/uAssets/filters/ubol-filters.txt",
+      "candidate": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/35504e215dbf003ba9662157d6538996164f612c/filters/ubol-filters.txt",
+      "git_blob": "3dfd858f84163f02820409598b12bb5ed69800fc",
+      "size": 35226,
+      "status": "historical candidate"
+    },
+    {
+      "url": "https://ublockorigin.github.io/uAssets/thirdparties/easylist.txt",
+      "candidate": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/35504e215dbf003ba9662157d6538996164f612c/thirdparties/easylist.txt",
+      "git_blob": "dc20a27a9fa75e6589d37f20e200c8c9a7229fd5",
+      "size": 2085675,
+      "status": "historical candidate"
+    },
+    {
+      "url": "https://ublockorigin.github.io/uAssets/thirdparties/easyprivacy.txt",
+      "candidate": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/35504e215dbf003ba9662157d6538996164f612c/thirdparties/easyprivacy.txt",
+      "git_blob": "11e7609901c488ff10a2795a6e1c7c652b75899d",
+      "size": 1512485,
+      "status": "historical candidate"
+    },
+    {
+      "url": "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=1&mimetype=plaintext",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://ublockorigin.github.io/uAssets/filters/badware.min.txt",
+      "candidate": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/35504e215dbf003ba9662157d6538996164f612c/filters/badware.min.txt",
+      "git_blob": "4ba52950bbb1d56fc7db2916bbdd23926ebe26ee",
+      "size": 164341,
+      "status": "historical candidate"
+    },
+    {
+      "url": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-hosts.txt",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://ublockorigin.github.io/uAssets/filters/filters-mobile.txt",
+      "candidate": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/35504e215dbf003ba9662157d6538996164f612c/filters/filters-mobile.txt",
+      "git_blob": "778544754f453ad0673126ee92261f6a2e46350a",
+      "size": 20923,
+      "status": "historical candidate"
+    },
+    {
+      "url": "https://filters.adtidy.org/extension/ublock/filters/11.txt",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://ublockorigin.github.io/uAssets/filters/lan-block.txt",
+      "candidate": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/35504e215dbf003ba9662157d6538996164f612c/filters/lan-block.txt",
+      "git_blob": "3b690ce9b2b59bc81e12de17c5fce59b75348c25",
+      "size": 10858,
+      "status": "historical candidate"
+    },
+    {
+      "url": "https://ublockorigin.github.io/uAssets/filters/privacy-removeparam.txt",
+      "candidate": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/35504e215dbf003ba9662157d6538996164f612c/filters/privacy-removeparam.txt",
+      "git_blob": "f0a48428bb31e9d4355c8af85a217d2bf0ec6cb4",
+      "size": 182538,
+      "status": "historical candidate"
+    },
+    {
+      "url": "https://ublockorigin.github.io/uAssets/thirdparties/easylist-ai.txt",
+      "candidate": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/35504e215dbf003ba9662157d6538996164f612c/thirdparties/easylist-ai.txt",
+      "git_blob": "90eed1bbae137542a346ef8f76f1982555de0c01",
+      "size": 14784,
+      "status": "historical candidate"
+    },
+    {
+      "url": "https://ublockorigin.github.io/uAssets/thirdparties/easylist-cookies.txt",
+      "candidate": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/35504e215dbf003ba9662157d6538996164f612c/thirdparties/easylist-cookies.txt",
+      "git_blob": "3ddc5ebd7a852183a9c8a643c29d700803df8089",
+      "size": 1221678,
+      "status": "historical candidate"
+    },
+    {
+      "url": "https://ublockorigin.github.io/uAssets/filters/annoyances-cookies.txt",
+      "candidate": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/35504e215dbf003ba9662157d6538996164f612c/filters/annoyances-cookies.txt",
+      "git_blob": "33941f9e70f60cd1da2f9ab8e924f3a020811a75",
+      "size": 378196,
+      "status": "historical candidate"
+    },
+    {
+      "url": "https://ublockorigin.github.io/uAssets/thirdparties/easylist-newsletters.txt",
+      "candidate": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/35504e215dbf003ba9662157d6538996164f612c/thirdparties/easylist-newsletters.txt",
+      "git_blob": "92de3a04b33ec7a884b1acc4de75b1dfbe18a6be",
+      "size": 304261,
+      "status": "historical candidate"
+    },
+    {
+      "url": "https://ublockorigin.github.io/uAssets/filters/annoyances-others.txt",
+      "candidate": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/35504e215dbf003ba9662157d6538996164f612c/filters/annoyances-others.txt",
+      "git_blob": "3dd55ba1ea2c094fae8057d9c33ce1fb7c36a333",
+      "size": 406978,
+      "status": "historical candidate"
+    },
+    {
+      "url": "https://ublockorigin.github.io/uAssets/thirdparties/easylist-social.txt",
+      "candidate": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/35504e215dbf003ba9662157d6538996164f612c/thirdparties/easylist-social.txt",
+      "git_blob": "af28988465e1b1a460421b66ed4210bd67fd5e75",
+      "size": 408759,
+      "status": "historical candidate"
+    },
+    {
+      "url": "https://ublockorigin.github.io/uAssets/thirdparties/easylist-chat.txt",
+      "candidate": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/35504e215dbf003ba9662157d6538996164f612c/thirdparties/easylist-chat.txt",
+      "git_blob": "6bf2174f0271b2eb89d9cc604cde1518c104660e",
+      "size": 10242,
+      "status": "historical candidate"
+    },
+    {
+      "url": "https://ublockorigin.github.io/uAssets/thirdparties/easylist-annoyances.txt",
+      "candidate": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/35504e215dbf003ba9662157d6538996164f612c/thirdparties/easylist-annoyances.txt",
+      "git_blob": "5863b99225f5ac28e43469216f1cd84b867aad8a",
+      "size": 164773,
+      "status": "historical candidate"
+    },
+    {
+      "url": "https://ublockorigin.github.io/uAssets/thirdparties/easylist-notifications.txt",
+      "candidate": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/35504e215dbf003ba9662157d6538996164f612c/thirdparties/easylist-notifications.txt",
+      "git_blob": "67c75c056ed3a7e0f5daea86da761b49cd9a3254",
+      "size": 77199,
+      "status": "historical candidate"
+    },
+    {
+      "url": "https://ublockorigin.github.io/uAssets/filters/experimental.min.txt",
+      "candidate": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/35504e215dbf003ba9662157d6538996164f612c/filters/experimental.min.txt",
+      "git_blob": "3132a0f7c0702952b1cf5fb1cfccf0e184b146ae",
+      "size": 15021,
+      "status": "historical candidate"
+    },
+    {
+      "url": "https://ublockorigin.github.io/uBOL-home/tests/test-filters.txt",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/AnXh3L0/blocklist/master/albanian-easylist-addition/Albania.txt",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/easylist/listear/master/Liste_AR.txt",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://stanev.org/abp/adblock_bg.txt",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://filters.adtidy.org/extension/ublock/filters/224.txt",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/tomasko126/easylistczechandslovak/master/filters.txt",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://easylist.to/easylistgermany/easylistgermany.txt",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://ubo-et.lepik.io/list.txt",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/finnish-easylist-addition/finnish-easylist-addition/gh-pages/Finland_adb.txt",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://filters.adtidy.org/extension/ublock/filters/16.txt",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://www.void.gr/kargig/void-gr-filters.txt",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DandelionSprout/adfilt/master/SerboCroatianList.txt",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/hufilter/hufilter@gh-pages/hufilter-ublock.txt",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/subscriptions/abpindo.txt",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://easylist-downloads.adblockplus.org/indianlist.txt",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PersianBlocker/PersianBlocker/main/PersianBlocker.txt",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/brave/adblock-lists/master/custom/is.txt",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/easylist/EasyListHebrew/master/EasyListHebrew.txt",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://easylist-downloads.adblockplus.org/easylistitaly.txt",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://filters.adtidy.org/extension/ublock/filters/7.txt",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/@filteringdev/filterslists-ko@latest/dist/filterslist-uBlockOrigin-classic.txt",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/EasyList-Lithuania/easylist_lithuania/master/easylistlithuania.txt",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Latvian-List/adblock-latvian/master/lists/latvian-list.txt",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DeepSpaceHarbor/Macedonian-adBlock-Filters/master/Filters",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://filters.adtidy.org/extension/ublock/filters/8.txt",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/DandelionSprout/adfilt/master/NorwegianList.txt",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/polish-adblock-filters/adblock.txt",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://hole.cert.pl/domains/v2/domains_ublock.txt",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/tcptomato/ROad-Block/master/road-block-filters-light.txt",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/easylist/ruadlist/{commit}/RuAdList-uBO.txt",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/easylist/ruadlist/master/cntblock.txt",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://easylist-downloads.adblockplus.org/easylistspanish.txt",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://filters.adtidy.org/extension/ublock/filters/9.txt",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/betterwebleon/slovenian-list/master/filters.txt",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/lassekongo83/Frellwits-filter-lists/master/Frellwits-Swedish-Filter.txt",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/easylist-thailand/easylist-thailand/master/subscription/easylist-thailand.txt",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://filters.adtidy.org/extension/ublock/filters/13.txt",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://filters.adtidy.org/extension/ublock/filters/23.txt",
+      "status": "unresolved"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/abpvn/abpvn/master/filter/abpvn_ublock.txt",
+      "status": "unresolved"
+    }
+  ]
+}
