@@ -1,3 +1,19 @@
+# V2.5.1 source rebuild — December 5, 2026
+
+The [test-only workflow run](https://github.com/Mayura211/AdShield-PRO-Edge/actions/runs/47407633624) completed successfully. The downloaded artifact was statically inspected:
+
+- Package version: 2026.1205.1; display version: 2.5.1 (source rebuild candidate).
+- 941/941 packaged files match the recorded SHA-256 values. The hash manifest also lists the intentionally excluded compiler log.txt.
+- All 121 captured filter input snapshots match their recorded SHA-256 hashes.
+- All 56 declared ruleset files parse as JSON, and all directly referenced manifest resources exist.
+- uBlock source, CodeMirror and serializer submodule source, filter snapshots, build scripts and GPL license are included in the source candidate.
+- Test extension ZIP SHA-256: c17022010c3dd25d91fc124f39e5da4ae50950c1d20e553c1697fbc2d1205469
+- Source candidate ZIP SHA-256: 80250804635800e5353f54eac163ce8d2955ca4f8f376ea05092ddeca3481904
+
+The new package is not the November V2.5 build. Browser runtime testing, complete third-party license review, and permanent public source publication are still required. The Actions artifact is temporary, and is not a durable source offer. The source archive's build.sh expects a fresh kit directory and fetches source revisions; rebuilding directly from the populated archive and frozen snapshots has not been independently verified. Do not treat the test candidate as a certified store release.
+
+---
+
 # V2.5 source audit — status on December 5, 2026
 
 **Not a complete corresponding-source offer.** Do not describe these materials as satisfying GPLv3 until the missing inputs and applicable license obligations have been resolved.
