@@ -1,7 +1,7 @@
 # AdShield PRO — Privacy Policy
 
 **Last updated:** December 5, 2026  
-**Applies to:** AdShield PRO 2.5.0 for Microsoft Edge, package version 2026.1127.1831. This policy does not cover the separate Android application.
+**Applies to:** AdShield PRO 2.5.1 for Microsoft Edge, package version 2026.1205.1, and the earlier 2.5.0 package 2026.1127.1831. This policy does not cover the separate Android application.
 
 ## Purpose and local processing
 
