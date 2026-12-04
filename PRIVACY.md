@@ -1,36 +1,42 @@
 # AdShield PRO — Privacy Policy
 
-**Last updated:** December 4, 2026  
-**Applies to:** AdShield PRO 2.5.0 for Microsoft Edge (package version 2026.1127.1831). This policy does not cover the separate Android apps.
+**Last updated:** December 5, 2026  
+**Applies to:** AdShield PRO 2.5.0 for Microsoft Edge, package version 2026.1127.1831. This policy does not cover the separate Android application.
 
-## Purpose
+## Purpose and local processing
 
-AdShield PRO is an independent content-blocking extension based on uBlock Origin Lite. It processes website addresses, network requests and page elements as needed to apply filtering rules and user-selected site preferences. These permissions are not intended for advertising, profiling or selling user information.
+AdShield PRO is an independent content-blocking extension based on uBlock Origin Lite. Its filtering functions process website addresses, network requests, page elements and site-specific preferences in the browser. Website access is used for content blocking, filtering and user-requested tools.
 
-## Local information and settings
-
-The extension uses browser storage for filtering preferences, site-specific settings, user filters, imported filter lists, compiled rules, caches and appearance preferences. Content filtering is performed in the browser using browser APIs and packaged filtering resources.
+The extension uses local and session storage for filtering preferences, site-specific settings, custom filters, imported filter lists, compiled rules, caches, appearance preferences and diagnostic settings. Enterprise-managed settings may also be supplied through the browser's managed storage.
 
 ## Optional YouTube playback diagnostics
 
-Playback monitoring is off unless explicitly enabled. While enabled, the extension checks the current YouTube watch page and the video's playback state to measure startup time. It retains up to 300 samples in browser local storage. Each sample contains elapsed time, playback or timeout status, filtering mode, whether experimental filtering was enabled, and a timestamp. The monitor reads the current video's identifier to distinguish navigation, but does not include the identifier or full video URL in saved samples.
+The playback monitor is off by default. When enabled, it reads the current YouTube watch-page video identifier and playback state to distinguish navigation and measure startup time. The identifier and full video URL are not included in saved playback samples.
 
-The diagnostic implementation sends samples internally to the extension's background process, not to a developer-operated server. Users can disable monitoring, view the results, clear stored samples, or export a CSV file themselves. Disabling monitoring stops new measurements; clearing samples removes the saved measurements.
+The monitor sends its measurements internally to the extension background process. Up to 300 samples are retained locally. Each contains elapsed time in milliseconds, playback or timeout status, filtering mode, whether experimental filtering was enabled, and a timestamp. The reviewed monitor contains no developer-server upload function.
 
-## External requests and third parties
+Users can turn monitoring off, inspect results, clear samples, or export a CSV file. Turning the monitor off stops new measurements but does not erase saved samples. Clearing samples deletes the stored measurements. Exported files are controlled by the user.
 
-If users import or update external filter lists, the extension fetches those lists from their configured providers, including referenced list resources. Those providers may receive ordinary request metadata such as IP address and browser headers and handle it under their own privacy policies. External websites and links have their own privacy practices. Microsoft Edge and its extension store may independently process installation, update and usage information under Microsoft's privacy terms.
+## External requests and reports
 
-## Data sharing and retention
+Imported filter lists may be fetched and automatically refreshed while enabled, including referenced resources within those lists. Filter providers may receive ordinary request metadata, such as IP address and browser headers. Their privacy policies govern their handling of that information.
 
-The reviewed diagnostic code does not upload playback samples to the developer. Local settings and filter data remain in browser storage until replaced, cleared or removed. The developer does not intend to sell user data or use it for personalized advertising. If users voluntarily contact support or share an exported file, they choose what information to provide; that information is used to respond to their request.
+If a user chooses the upstream filter-issue reporting or issue-search feature, the extension opens GitHub. A report may include the selected website URL, issue category and troubleshooting configuration; an issue search may include the website hostname. Users should review the information before proceeding with a report. GitHub and other external websites have their own privacy policies.
+
+Microsoft Edge and Microsoft Edge Add-ons independently handle extension installation, updates and other browser/store services under Microsoft's privacy terms.
+
+## Data use, sharing and retention
+
+The developer does not sell personal information or use extension data for personalized advertising. No developer-operated telemetry endpoint was identified in the reviewed AdShield diagnostic code. The extension's locally stored settings and filter data are kept until replaced, cleared or removed. Playback samples are subject to the 300-sample limit described above.
+
+If users voluntarily contact support or share a diagnostic export, they choose what information to send; that information is used to respond to their request. Public issue trackers may make submitted information publicly visible.
 
 ## Your controls
 
-Use the extension settings to manage filters and playback monitoring. Use the diagnostics panel to clear or export samples. Use Microsoft Edge's extension management settings to control website permissions, disable the extension, or uninstall it. Removing the extension normally removes its local extension storage; files you exported separately are under your control.
+Use the extension settings to manage filters, permissions and playback monitoring. Disable imported lists to stop their scheduled updates. Use the diagnostics panel to clear or export samples. Use Microsoft Edge extension management to control website access, disable or uninstall the extension. Uninstalling normally removes local extension storage; separately exported files remain under the user's control.
 
-## Contact and changes
+## Contact and policy changes
 
-For privacy questions, use the support contact provided in the Microsoft Edge Add-ons listing or the developer's repository: https://github.com/Mayura211/AdShield-PRO-Edge.
+For privacy questions, contact the developer using the support contact in the Microsoft Edge Add-ons listing or the project repository: https://github.com/Mayura211/AdShield-PRO-Edge.
 
 This policy will be updated when the extension's data-handling practices change.
