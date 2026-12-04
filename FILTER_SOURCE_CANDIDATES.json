@@ -176,11 +176,21 @@
     },
     {
       "url": "https://raw.githubusercontent.com/AnXh3L0/blocklist/master/albanian-easylist-addition/Albania.txt",
-      "status": "unresolved"
+      "status": "historical candidate",
+      "repo": "AnXh3L0/blocklist",
+      "path": "albanian-easylist-addition/Albania.txt",
+      "commit": "126dd235cfe1dc67064366165ad65fc3028dc78f",
+      "date": "2024-07-10T19:36:47Z",
+      "candidate": "https://raw.githubusercontent.com/AnXh3L0/blocklist/126dd235cfe1dc67064366165ad65fc3028dc78f/albanian-easylist-addition/Albania.txt"
     },
     {
       "url": "https://raw.githubusercontent.com/easylist/listear/master/Liste_AR.txt",
-      "status": "unresolved"
+      "status": "historical candidate",
+      "repo": "easylist/listear",
+      "path": "Liste_AR.txt",
+      "commit": "ddfb290aa9e52b503eebb13b5bffdcfaf51784fa",
+      "date": "2026-11-12T00:04:10Z",
+      "candidate": "https://raw.githubusercontent.com/easylist/listear/ddfb290aa9e52b503eebb13b5bffdcfaf51784fa/Liste_AR.txt"
     },
     {
       "url": "https://stanev.org/abp/adblock_bg.txt",
@@ -192,7 +202,12 @@
     },
     {
       "url": "https://raw.githubusercontent.com/tomasko126/easylistczechandslovak/master/filters.txt",
-      "status": "unresolved"
+      "status": "historical candidate",
+      "repo": "tomasko126/easylistczechandslovak",
+      "path": "filters.txt",
+      "commit": "f3de4b8395c3e6220b96e854ab8d94704cf4ced9",
+      "date": "2026-11-06T17:54:01Z",
+      "candidate": "https://raw.githubusercontent.com/tomasko126/easylistczechandslovak/f3de4b8395c3e6220b96e854ab8d94704cf4ced9/filters.txt"
     },
     {
       "url": "https://easylist.to/easylistgermany/easylistgermany.txt",
@@ -204,7 +219,12 @@
     },
     {
       "url": "https://raw.githubusercontent.com/finnish-easylist-addition/finnish-easylist-addition/gh-pages/Finland_adb.txt",
-      "status": "unresolved"
+      "status": "historical candidate",
+      "repo": "finnish-easylist-addition/finnish-easylist-addition",
+      "path": "Finland_adb.txt",
+      "commit": "88d6c542d02df3cd5a1f358938f807fb15425db2",
+      "date": "2026-11-22T16:40:10Z",
+      "candidate": "https://raw.githubusercontent.com/finnish-easylist-addition/finnish-easylist-addition/88d6c542d02df3cd5a1f358938f807fb15425db2/Finland_adb.txt"
     },
     {
       "url": "https://filters.adtidy.org/extension/ublock/filters/16.txt",
@@ -216,7 +236,12 @@
     },
     {
       "url": "https://raw.githubusercontent.com/DandelionSprout/adfilt/master/SerboCroatianList.txt",
-      "status": "unresolved"
+      "status": "historical candidate",
+      "repo": "DandelionSprout/adfilt",
+      "path": "SerboCroatianList.txt",
+      "commit": "554dfa4bb6177542fb157c1ff012ed3c7c354c34",
+      "date": "2026-10-09T17:15:16Z",
+      "candidate": "https://raw.githubusercontent.com/DandelionSprout/adfilt/554dfa4bb6177542fb157c1ff012ed3c7c354c34/SerboCroatianList.txt"
     },
     {
       "url": "https://cdn.jsdelivr.net/gh/hufilter/hufilter@gh-pages/hufilter-ublock.txt",
@@ -224,7 +249,12 @@
     },
     {
       "url": "https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/subscriptions/abpindo.txt",
-      "status": "unresolved"
+      "status": "historical candidate",
+      "repo": "ABPindo/indonesianadblockrules",
+      "path": "subscriptions/abpindo.txt",
+      "commit": "e25ae873ccc0b3bf182a8a0b0a6ced8602d768ef",
+      "date": "2026-11-24T14:11:35Z",
+      "candidate": "https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/e25ae873ccc0b3bf182a8a0b0a6ced8602d768ef/subscriptions/abpindo.txt"
     },
     {
       "url": "https://easylist-downloads.adblockplus.org/indianlist.txt",
@@ -232,7 +262,12 @@
     },
     {
       "url": "https://raw.githubusercontent.com/PersianBlocker/PersianBlocker/main/PersianBlocker.txt",
-      "status": "unresolved"
+      "status": "historical candidate",
+      "repo": "PersianBlocker/PersianBlocker",
+      "path": "PersianBlocker.txt",
+      "commit": "bc44373d2cd7ac50f107a445182df3f6b5ad1f04",
+      "date": "2026-09-17T06:32:08Z",
+      "candidate": "https://raw.githubusercontent.com/PersianBlocker/PersianBlocker/bc44373d2cd7ac50f107a445182df3f6b5ad1f04/PersianBlocker.txt"
     },
     {
       "url": "https://raw.githubusercontent.com/brave/adblock-lists/master/custom/is.txt",
