@@ -1,0 +1,47 @@
+name: AdShield source rebuild (test only)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - AdShield_V2.5.1_Source_Build_Kit.zip
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Extract source rebuild kit
+        run: |
+          mkdir -p "$RUNNER_TEMP/adshield-kit"
+          unzip -q AdShield_V2.5.1_Source_Build_Kit.zip -d "$RUNNER_TEMP/adshield-kit"
+      - name: Rebuild from source and capture inputs
+        run: |
+          cd "$RUNNER_TEMP/adshield-kit"
+          bash build.sh
+      - name: Upload test candidate and source archive
+        uses: actions/upload-artifact@v4
+        with:
+          name: AdShield-V2.5.1-TEST-ONLY
+          path: ${{ runner.temp }}/adshield-kit/output/
+          if-no-files-found: error
+      - name: Preserve compiler logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: AdShield-source-build-logs
+          path: |
+            ${{ runner.temp }}/adshield-kit/compiler.log
+            ${{ runner.temp }}/adshield-kit/dependency-revisions.txt
+            ${{ runner.temp }}/adshield-kit/snapshot-sha256.json
+          if-no-files-found: warn
