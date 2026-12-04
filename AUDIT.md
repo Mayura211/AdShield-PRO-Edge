@@ -1,11 +1,11 @@
-# V2.5 release audit status
+# V2.5 audit status
 
-Static inspection of supplied V2.5 ZIP, SHA-256 `6beabf400a8a618439469def79916a92a9833cf8b7859b91f0fe40aab6884fbd`.
+Reviewed the supplied manifest, diagnostic monitor and background source, upstream background source, build notice, README and LICENSE.txt. The supplied README identifies upstream uBO Lite 2026.1127.1828 and documents V2.3–2.5 changes. See [UPSTREAM.md](UPSTREAM.md) and [partial-source](partial-source/).
 
-- Manifest version 3; package version 2026.1127.1831; display version 2.5.0.
-- Original Raymond Hill copyright and GPL-3.0-or-later source notices are present; LICENSE.txt is included.
-- The optional monitor saves up to 300 local timing samples with mode, experimental flag, playback status and timestamp. It has local clear and CSV export controls.
-- External filter-list fetching is supported. The diagnostic code has no direct external upload.
-- Privacy policy updated to reflect these findings. Runtime network testing and final store declarations still require review.
-- The supplied archive includes editable extension files and generated rulesets. Its ADSHIELD_README.txt explicitly warns that complete corresponding source has not been established. Upstream build scripts and the exact filter-list inputs/versions and modifications are still required before representing this as complete corresponding source.
-- No filtering engine files were changed during this audit.
+- Manifest V3; package version 2026.1127.1831; display version 2.5.0.
+- Original copyright and GPL-3.0-or-later source notices are present in reviewed JS files.
+- **Correction:** the supplied package's LICENSE.txt is the Inter font SIL OFL 1.1 notice, not the GPL text. Retain it and include a separate verbatim GPL license in the distribution. The repository's LICENSE contains GPL v3.
+- The diagnostic background stores up to 300 samples in browser local storage if monitoring is enabled. It stores timing, status, mode, experimental flag and timestamp; it contains no external upload code. The monitor uses internal runtime messaging.
+- Background code supports imported filter lists. A screenshot of the service-worker Network panel showed no requests during the displayed observation; this does not establish the absence of all transfers.
+- The README explicitly warns against redistribution before complete corresponding source and GPL obligations are satisfied. Exact changed source files, generated rule inputs, and build scripts must still be established. This repository is not a complete corresponding source offer.
+- No filtering engine files were changed.
