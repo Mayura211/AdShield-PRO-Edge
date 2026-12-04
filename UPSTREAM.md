@@ -13,3 +13,11 @@ git clone --branch 2026.1127.1828 --recurse-submodules https://github.com/uBlock
 ```
 
 The supplied manifest identifies AdShield PRO package version 2026.1127.1831 (display version 2.5.0). The three user-supplied source snapshots are in [partial-source](partial-source/). The exact relationship of the distributed package to the upstream release, all custom modifications, filter-list source snapshots and build inputs must still be established. These links and partial files are not a complete corresponding source offer. Do not publish the extension on that basis alone.
+
+## Nested source dependencies (verified from local clone output)
+
+- CodeMirror uBOL: https://github.com/gorhill/codemirror-ubol/tree/a9762d064abb81c24a83de7f36507b7c0f2cbb70
+- s14e serializer: https://github.com/gorhill/s14e-serializer/tree/1f028eb315c14bb11f23f0ef6c4bf6c339d3b0b1
+- publish-extension (nested): https://github.com/gorhill/publish-extension/tree/e45c4c9b9deff033ceabf5b6717967ebca2dce67
+
+The developer successfully cloned the release and recursive submodules locally using a shallow clone. The original release workflow is [run 46049750434](https://github.com/uBlockOrigin/uBOL-home/actions/runs/46049750434). Its job completed successfully, but the API returned no retained workflow artifacts. The pinned generator attempts to read cached filter-list inputs and fetches them if absent. Its log messages alone do not establish whether an input was a cache hit, or identify its exact revision. Historical filter-list input contents remain unverified.
