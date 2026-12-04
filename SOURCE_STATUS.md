@@ -1,0 +1,32 @@
+# V2.5 source audit — status on December 5, 2026
+
+**Not a complete corresponding-source offer.** Do not describe these materials as satisfying GPLv3 until the missing inputs and applicable license obligations have been resolved.
+
+## Verified package provenance
+
+- Base archive: uBOLite_2026.1127.1828.edge.zip
+- Base SHA-256: cd4330bfd4253a40bc7519384e00da16815e1a24c0323fd18b6d1feaa7adc26b
+- Local V2.5 package SHA-256: 6beabf400a8a618439469def79916a92a9833cf8b7859b91f0fe40aab6884fbd
+- 932 base files; 941 V2.5 files; 916 unchanged, 16 modified, 9 added.
+- Repackaging verification: 941/941 file contents reproduced using the original prebuilt base and exact replacement files. It does not establish compilation from original sources.
+
+## Source candidates
+
+- uBOL-home: https://github.com/uBlockOrigin/uBOL-home/tree/ecd9790e0e74f0084734f632e10b668569270b04
+- uBlock: https://github.com/gorhill/uBlock/tree/e159d57496ebacd6cfa3a30e6e8d618ee2dcb6a9
+- uAssets published: https://github.com/uBlockOrigin/uAssets/tree/35504e215dbf003ba9662157d6538996164f612c
+- uAssets source: https://github.com/uBlockOrigin/uAssets/tree/c3250fa816058ee239f4b9cbff5e21d7812a39c6
+- See [FILTER_SOURCE_CANDIDATES.json](FILTER_SOURCE_CANDIDATES.json) for historical candidate mapping.
+- Local audit collected candidates for 63 distinct filter URLs. 21 historical snapshots match recorded Git blob hashes; 22 lack expected blob hashes. An additional 20 current snapshots are not verified historical inputs. Several explicitly postdate the November 27 base build.
+
+## Open requirements
+
+1. Recover the actual historical filter inputs and any included resources, or prepare a replacement build from documented frozen inputs; do not substitute current snapshots and call them original.
+2. Verify build dependency revisions (including codemirror-ubol and s14e-serializer), source for generated scriptlets, and the license and attribution notices for all distributed components.
+3. Publish the complete corresponding source for the actual distributed package. The local modification and audit ZIPs have not been uploaded to this repository.
+4. Test the exact package in Edge, including runtime network behavior, and verify the final store declarations.
+5. Submit through the developer's Partner Center account only when ready.
+
+References: https://www.gnu.org/licenses/gpl-3.0.en.html and https://learn.microsoft.com/en-us/microsoft-edge/extensions/publish/publish-extension
+
+The extension package and filtering engine were not modified by this documentation update.
