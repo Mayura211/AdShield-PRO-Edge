@@ -429,7 +429,12 @@
     },
     {
       "url": "https://raw.githubusercontent.com/abpvn/abpvn/master/filter/abpvn_ublock.txt",
-      "status": "unresolved"
+      "status": "historical candidate",
+      "repo": "abpvn/abpvn",
+      "path": "filter/abpvn_ublock.txt",
+      "commit": "5cc4c49aa29b4a6498dd3cb9d296564d73ad5de7",
+      "date": "2026-11-27T01:38:23Z",
+      "candidate": "https://raw.githubusercontent.com/abpvn/abpvn/5cc4c49aa29b4a6498dd3cb9d296564d73ad5de7/filter/abpvn_ublock.txt"
     }
   ]
 }
