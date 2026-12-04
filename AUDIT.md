@@ -1,11 +1,16 @@
-# V2.5 audit status
+# V2.5 source and privacy audit
 
-Reviewed the supplied manifest, diagnostic monitor and background source, upstream background source, build notice, README and LICENSE.txt. The supplied README identifies upstream uBO Lite 2026.1127.1828 and documents V2.3–2.5 changes. See [UPSTREAM.md](UPSTREAM.md) and [partial-source](partial-source/).
-
+## Verified against the supplied archives
+- AdShield PRO V2.5 Edge ZIP contains 941 files; SHA-256: `6beabf400a8a618439469def79916a92a9833cf8b7859b91f0fe40aab6884fbd`.
 - Manifest V3; package version 2026.1127.1831; display version 2.5.0.
-- Original copyright and GPL-3.0-or-later source notices are present in reviewed JS files.
-- **Correction:** the supplied package's LICENSE.txt is the Inter font SIL OFL 1.1 notice, not the GPL text. Retain it and include a separate verbatim GPL license in the distribution. The repository's LICENSE contains GPL v3.
-- The diagnostic background stores up to 300 samples in browser local storage if monitoring is enabled. It stores timing, status, mode, experimental flag and timestamp; it contains no external upload code. The monitor uses internal runtime messaging.
-- Background code supports imported filter lists. A screenshot of the service-worker Network panel showed no requests during the displayed observation; this does not establish the absence of all transfers.
-- The README explicitly warns against redistribution before complete corresponding source and GPL obligations are satisfied. Exact changed source files, generated rule inputs, and build scripts must still be established. This repository is not a complete corresponding source offer.
-- No filtering engine files were changed.
+- **License correction after direct archive inspection:** the root LICENSE.txt contains GPL v3. The separate Inter font license is at css/fonts/Inter/LICENSE.txt. The previously supplied standalone Inter font license saved under partial-source/LICENSE.txt is not the root license of the original ZIP.
+- Original copyright and GPL-3.0-or-later notices are present in reviewed JavaScript.
+- Optional diagnostics store up to 300 local timing samples, containing duration, playback status, filtering mode, experimental flag and timestamp. The reviewed diagnostic scripts contain no external upload code. The UI supports clearing and local CSV export.
+- Imported filter-list fetching is supported. A service-worker Network screenshot showed zero requests in the displayed observation; runtime privacy across all extension contexts is not fully established.
+- The V2 Engine Builder contains build.py, BUILD_EDGE.bat, BUILD_CHROME.bat and README.txt. It downloads and hash-verifies an official prebuilt release and changes manifest identity. It does not compile the V2.5 engine and filter inputs from corresponding source.
+- The supplied V2.5 README explicitly warns against redistribution until complete corresponding source and applicable GPL obligations are satisfied.
+
+## Remaining work
+Obtain the exact upstream release archive, establish the actual changes and preferred editable source, preserve the pinned upstream build source and exact filter inputs, and verify the complete corresponding-source distribution and applicable third-party notices. See [UPSTREAM.md](UPSTREAM.md). This repository is not yet a complete corresponding-source offer.
+
+A local source-preparation archive was created with the original 941 files, original V2 builder, file SHA-256 manifest, repackaging and upstream-comparison utilities. Its contents were verified against the supplied archive; it has not been uploaded to this repository. The upstream binary download failed in the audit environment. No filtering engine file was changed.
