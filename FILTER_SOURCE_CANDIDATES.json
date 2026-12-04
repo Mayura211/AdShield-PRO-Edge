@@ -215,7 +215,12 @@
     },
     {
       "url": "https://ubo-et.lepik.io/list.txt",
-      "status": "unresolved"
+      "status": "historical candidate",
+      "repo": "sander85/uBO-et",
+      "commit": "23f9c1df02716bb78a0c11fc7cf6aaab5ff75dd9",
+      "path": "list.txt",
+      "candidate": "https://raw.githubusercontent.com/sander85/uBO-et/23f9c1df02716bb78a0c11fc7cf6aaab5ff75dd9/list.txt",
+      "note": "Publisher repository file; historical hosted response unverified"
     },
     {
       "url": "https://raw.githubusercontent.com/finnish-easylist-addition/finnish-easylist-addition/gh-pages/Finland_adb.txt",
@@ -232,7 +237,12 @@
     },
     {
       "url": "https://www.void.gr/kargig/void-gr-filters.txt",
-      "status": "unresolved"
+      "status": "historical candidate",
+      "repo": "kargig/greek-adblockplus-filter",
+      "commit": "50fe83a7bbaef7fc20d243e15b6aceaeb1089de4",
+      "path": "void-gr-filters.txt",
+      "candidate": "https://raw.githubusercontent.com/kargig/greek-adblockplus-filter/50fe83a7bbaef7fc20d243e15b6aceaeb1089de4/void-gr-filters.txt",
+      "note": "Publisher repository file; historical hosted response unverified"
     },
     {
       "url": "https://raw.githubusercontent.com/DandelionSprout/adfilt/master/SerboCroatianList.txt",
@@ -435,6 +445,28 @@
       "commit": "5cc4c49aa29b4a6498dd3cb9d296564d73ad5de7",
       "date": "2026-11-27T01:38:23Z",
       "candidate": "https://raw.githubusercontent.com/abpvn/abpvn/5cc4c49aa29b4a6498dd3cb9d296564d73ad5de7/filter/abpvn_ublock.txt"
+    }
+  ],
+  "alternative_source_trees": [
+    {
+      "repo": "AdguardTeam/AdguardFilters",
+      "commit": "5977728ee0985195e5e11bc0ccedabd0e8d0f32c",
+      "note": "Editable source tree for AdGuard lists; exact CDN builds not recovered"
+    },
+    {
+      "repo": "AdguardTeam/FiltersRegistry",
+      "commit": "6aee1d3aac61e937dc00e4979a7222c6df4d8a06",
+      "note": "Registry source and third-party filter candidates, not exact served files"
+    },
+    {
+      "repo": "easylist/easylist",
+      "commit": "3dccab6275adf2883555fdcac87845e1cd1841af",
+      "note": "Editable EasyList source tree, exact generated regional files unresolved"
+    },
+    {
+      "repo": "mediumkreation/IndianList",
+      "commit": "a06d221b8ec53cc6a6fe8ed76bfef5afd2029eee",
+      "note": "Editable IndianList source tree, exact served list unresolved"
     }
   ]
 }
