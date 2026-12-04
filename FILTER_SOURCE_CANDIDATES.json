@@ -271,11 +271,21 @@
     },
     {
       "url": "https://raw.githubusercontent.com/brave/adblock-lists/master/custom/is.txt",
-      "status": "unresolved"
+      "status": "historical candidate",
+      "repo": "brave/adblock-lists",
+      "path": "custom/is.txt",
+      "commit": "2df4f3622379247a1c3ed4e2782a945755f548a8",
+      "date": "2026-10-06T23:21:06Z",
+      "candidate": "https://raw.githubusercontent.com/brave/adblock-lists/2df4f3622379247a1c3ed4e2782a945755f548a8/custom/is.txt"
     },
     {
       "url": "https://raw.githubusercontent.com/easylist/EasyListHebrew/master/EasyListHebrew.txt",
-      "status": "unresolved"
+      "status": "historical candidate",
+      "repo": "easylist/EasyListHebrew",
+      "path": "EasyListHebrew.txt",
+      "commit": "67e6f7642970a89fcdb381792aefcaed1ddda126",
+      "date": "2026-11-27T12:57:15Z",
+      "candidate": "https://raw.githubusercontent.com/easylist/EasyListHebrew/67e6f7642970a89fcdb381792aefcaed1ddda126/EasyListHebrew.txt"
     },
     {
       "url": "https://easylist-downloads.adblockplus.org/easylistitaly.txt",
@@ -291,15 +301,30 @@
     },
     {
       "url": "https://raw.githubusercontent.com/EasyList-Lithuania/easylist_lithuania/master/easylistlithuania.txt",
-      "status": "unresolved"
+      "status": "historical candidate",
+      "repo": "EasyList-Lithuania/easylist_lithuania",
+      "path": "easylistlithuania.txt",
+      "commit": "8bab763815af2bc489717aa3e61c290b34f05837",
+      "date": "2026-10-08T13:38:31Z",
+      "candidate": "https://raw.githubusercontent.com/EasyList-Lithuania/easylist_lithuania/8bab763815af2bc489717aa3e61c290b34f05837/easylistlithuania.txt"
     },
     {
       "url": "https://raw.githubusercontent.com/Latvian-List/adblock-latvian/master/lists/latvian-list.txt",
-      "status": "unresolved"
+      "status": "historical candidate",
+      "repo": "Latvian-List/adblock-latvian",
+      "path": "lists/latvian-list.txt",
+      "commit": "2835b85fac659abd6f05f9fa5af052e492056044",
+      "date": "2026-05-14T07:59:38Z",
+      "candidate": "https://raw.githubusercontent.com/Latvian-List/adblock-latvian/2835b85fac659abd6f05f9fa5af052e492056044/lists/latvian-list.txt"
     },
     {
       "url": "https://raw.githubusercontent.com/DeepSpaceHarbor/Macedonian-adBlock-Filters/master/Filters",
-      "status": "unresolved"
+      "status": "historical candidate",
+      "repo": "DeepSpaceHarbor/Macedonian-adBlock-Filters",
+      "path": "Filters",
+      "commit": "1db2c364178cc0496e62caf563f9a9201218563a",
+      "date": "2026-11-23T22:44:00Z",
+      "candidate": "https://raw.githubusercontent.com/DeepSpaceHarbor/Macedonian-adBlock-Filters/1db2c364178cc0496e62caf563f9a9201218563a/Filters"
     },
     {
       "url": "https://filters.adtidy.org/extension/ublock/filters/8.txt",
@@ -307,11 +332,21 @@
     },
     {
       "url": "https://raw.githubusercontent.com/DandelionSprout/adfilt/master/NorwegianList.txt",
-      "status": "unresolved"
+      "status": "historical candidate",
+      "repo": "DandelionSprout/adfilt",
+      "path": "NorwegianList.txt",
+      "commit": "98eaca3e8affe1d4c92ccb999a391e834cba41f7",
+      "date": "2026-11-25T22:05:48Z",
+      "candidate": "https://raw.githubusercontent.com/DandelionSprout/adfilt/98eaca3e8affe1d4c92ccb999a391e834cba41f7/NorwegianList.txt"
     },
     {
       "url": "https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/polish-adblock-filters/adblock.txt",
-      "status": "unresolved"
+      "status": "historical candidate",
+      "repo": "MajkiIT/polish-ads-filter",
+      "path": "polish-adblock-filters/adblock.txt",
+      "commit": "a1c285e59a0a2bdfbfda2eb3c8e452fa500ebecb",
+      "date": "2026-11-22T11:30:18Z",
+      "candidate": "https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/a1c285e59a0a2bdfbfda2eb3c8e452fa500ebecb/polish-adblock-filters/adblock.txt"
     },
     {
       "url": "https://hole.cert.pl/domains/v2/domains_ublock.txt",
